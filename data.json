@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-02",
-  "analysis_date": "2026-12-02",
+  "updated": "2026-12-03",
+  "analysis_date": "2026-12-03",
   "names": [
     {
       "sym": "SOUN",
       "co": "SoundHound AI",
       "yf": "SOUN",
-      "price": "$3.06",
-      "spot": 3.06,
-      "chg": "−27.5% · 1mo",
+      "price": "$3.21",
+      "spot": 3.21,
+      "chg": "−22.1% · 1mo",
       "dir": "down",
       "levels": [
         [
@@ -17,11 +17,11 @@
         ],
         [
           "Resistance",
-          "$4.32"
+          "$4.26"
         ],
         [
           "In range",
-          "26%"
+          "36%"
         ]
       ],
       "call": {
@@ -30,11 +30,11 @@
         "why": [
           [
             "The read",
-            "Sitting at <b>26%</b> of its 20-day range, between $2.61 and $4.32, RSI 33. Nothing in the trend, the range or the momentum lines up into a call setup here."
+            "Sitting at <b>36%</b> of its 20-day range, between $2.61 and $4.26, RSI 41. Nothing in the trend, the range or the momentum lines up into a call setup here."
           ],
           [
             "Watch for",
-            "A clean break of $4.32 on volume would start something. Until then, no setup = no trade."
+            "A clean break of $4.26 on volume would start something. Until then, no setup = no trade."
           ]
         ],
         "since": "2026-08-26"
@@ -45,33 +45,33 @@
         "why": [
           [
             "The read",
-            "Under both averages ($3.37 / $4.44) at <b>26%</b> of range, RSI 33. Breaking down with room left toward $2.61."
+            "Under both averages ($3.27 / $4.32) at <b>36%</b> of range, RSI 41. Breaking down with room left toward $2.61."
           ],
           [
             "Watch for",
-            "Void if it reclaims $3.37. That's the stop. Set it before you're in, not after."
+            "Void if it reclaims $3.27. That's the stop. Set it before you're in, not after."
           ]
         ],
         "since": "2026-12-02"
       },
-      "ivNear": 0.878,
-      "ivFar": 0.878,
+      "ivNear": 0.531,
+      "ivFar": 0.629,
       "near": {
         "expiry": "2026-12-04",
-        "dte": 2,
-        "call_cost": 11.26,
-        "put_cost": 5.19,
-        "call_quoted": false,
-        "put_quoted": false
+        "dte": 1,
+        "call_cost": 17.5,
+        "put_cost": 2.5,
+        "call_quoted": true,
+        "put_quoted": true
       }
     },
     {
       "sym": "HIMS",
       "co": "Hims & Hers Health",
       "yf": "HIMS",
-      "price": "$15.51",
-      "spot": 15.51,
-      "chg": "−44.0% · 1mo",
+      "price": "$14.94",
+      "spot": 14.94,
+      "chg": "−41.9% · 1mo",
       "dir": "down",
       "levels": [
         [
@@ -80,11 +80,11 @@
         ],
         [
           "Resistance",
-          "$26.66"
+          "$26.00"
         ],
         [
           "In range",
-          "8%"
+          "3%"
         ]
       ],
       "call": {
@@ -93,120 +93,57 @@
         "why": [
           [
             "The read",
-            "Under both averages ($18.95 / $24.92) and sitting at <b>8%</b> of its range, RSI 31. Still falling, no buyer showing up yet."
+            "Under both averages ($17.83 / $24.35) and sitting at <b>3%</b> of its range, RSI 18. Still falling, no buyer showing up yet."
           ],
           [
             "Watch for",
-            "A real base plus a reclaim of $18.95 on volume. Not yet. Don't catch it."
+            "A real base plus a reclaim of $17.83 on volume. Not yet. Don't catch it."
           ]
         ],
         "since": "2026-11-12"
       },
       "put": {
-        "verdict": "go",
-        "vlabel": "Looks solid",
+        "verdict": "wait",
+        "vlabel": "Late",
         "why": [
           [
             "The read",
-            "Under both averages ($18.95 / $24.92) at <b>8%</b> of range, RSI 31. Breaking down with room left toward $14.60."
+            "Already down at <b>3%</b> of its 20-day range with RSI 18. Puts were the trade getting here. The easy down-money is spent."
           ],
           [
             "Watch for",
-            "Void if it reclaims $18.95. That's the stop. Set it before you're in, not after."
+            "A failed bounce into $17.83 is a cleaner short than chasing fresh lows. Shorting down here is late."
           ]
         ],
-        "since": "2026-12-02"
+        "since": "2026-12-03"
       },
-      "ivNear": 1.053,
-      "ivFar": 1.053,
+      "ivNear": 0.789,
+      "ivFar": 0.747,
       "near": {
         "expiry": "2026-12-04",
-        "dte": 2,
-        "call_cost": 28.44,
-        "put_cost": 77.09,
-        "call_quoted": false,
-        "put_quoted": false
+        "dte": 1,
+        "call_cost": 32.0,
+        "put_cost": 29.5,
+        "call_quoted": true,
+        "put_quoted": true
       }
     },
     {
       "sym": "AI",
       "co": "C3.ai",
       "yf": "AI",
-      "price": "$10.79",
-      "spot": 10.79,
-      "chg": "−8.9% · 1mo",
+      "price": "$8.15",
+      "spot": 8.15,
+      "chg": "−29.4% · 1mo",
       "dir": "down",
       "levels": [
         [
           "Support",
-          "$9.13"
+          "$8.15"
         ],
         [
           "Resistance",
           "$12.19"
-        ],
-        [
-          "In range",
-          "54%"
-        ]
-      ],
-      "call": {
-        "verdict": "wait",
-        "vlabel": "Watch",
-        "why": [
-          [
-            "The read",
-            "Sitting at <b>54%</b> of its 20-day range, between $9.13 and $12.19, RSI 40. Nothing in the trend, the range or the momentum lines up into a call setup here."
-          ],
-          [
-            "Watch for",
-            "A clean break of $12.19 on volume would start something. Until then, no setup = no trade."
-          ]
-        ],
-        "since": "2026-10-30"
-      },
-      "put": {
-        "verdict": "skip",
-        "vlabel": "Skip",
-        "why": [
-          [
-            "The read",
-            "Sitting at <b>54%</b> of its 20-day range, between $9.13 and $12.19, RSI 40. There's no breakdown underway to sell into, the short conditions aren't lining up."
-          ],
-          [
-            "Watch for",
-            "No clean put edge here. A decisive loss of $9.13 would change that, don't chase it before then."
-          ]
-        ],
-        "since": "2026-12-01"
-      },
-      "ivNear": 0.717,
-      "ivFar": 0.717,
-      "near": {
-        "expiry": "2026-12-04",
-        "dte": 2,
-        "call_cost": 14.15,
-        "put_cost": 34.91,
-        "call_quoted": false,
-        "put_quoted": false
-      }
-    },
-    {
-      "sym": "ODD",
-      "co": "Oddity Tech · AI beauty",
-      "yf": "ODD",
-      "price": "$13.48",
-      "spot": 13.48,
-      "chg": "−37.8% · 1mo",
-      "dir": "down",
-      "levels": [
-        [
-          "Support",
-          "$13.48"
-        ],
-        [
-          "Resistance",
-          "$21.70"
         ],
         [
           "In range",
@@ -219,14 +156,14 @@
         "why": [
           [
             "The read",
-            "Under both averages ($16.69 / $19.06) and sitting at <b>0%</b> of its range, RSI 23. Still falling, no buyer showing up yet."
+            "Under both averages ($10.66 / $11.19) and sitting at <b>0%</b> of its range, RSI 26. Still falling, no buyer showing up yet."
           ],
           [
             "Watch for",
-            "A real base plus a reclaim of $16.69 on volume. Not yet. Don't catch it."
+            "A real base plus a reclaim of $10.66 on volume. Not yet. Don't catch it."
           ]
         ],
-        "since": "2026-12-01"
+        "since": "2026-10-30"
       },
       "put": {
         "verdict": "wait",
@@ -234,22 +171,85 @@
         "why": [
           [
             "The read",
-            "Already down at <b>0%</b> of its 20-day range with RSI 23. Puts were the trade getting here. The easy down-money is spent."
+            "Already down at <b>0%</b> of its 20-day range with RSI 26. Puts were the trade getting here. The easy down-money is spent."
           ],
           [
             "Watch for",
-            "A failed bounce into $16.69 is a cleaner short than chasing fresh lows. Shorting down here is late."
+            "A failed bounce into $10.66 is a cleaner short than chasing fresh lows. Shorting down here is late."
           ]
         ],
-        "since": "2026-11-24"
+        "since": "2026-12-03"
       },
-      "ivNear": 1.037,
-      "ivFar": 1.037,
+      "ivNear": 0.617,
+      "ivFar": 0.533,
       "near": {
         "expiry": "2026-12-04",
-        "dte": 2,
-        "call_cost": 69.16,
-        "put_cost": 20.88,
+        "dte": 1,
+        "call_cost": 23.5,
+        "put_cost": 29.0,
+        "call_quoted": true,
+        "put_quoted": true
+      }
+    },
+    {
+      "sym": "ODD",
+      "co": "Oddity Tech · AI beauty",
+      "yf": "ODD",
+      "price": "$13.71",
+      "spot": 13.71,
+      "chg": "−31.7% · 1mo",
+      "dir": "down",
+      "levels": [
+        [
+          "Support",
+          "$13.48"
+        ],
+        [
+          "Resistance",
+          "$21.70"
+        ],
+        [
+          "In range",
+          "3%"
+        ]
+      ],
+      "call": {
+        "verdict": "wait",
+        "vlabel": "No base",
+        "why": [
+          [
+            "The read",
+            "Under both averages ($15.99 / $18.88) and sitting at <b>3%</b> of its range, RSI 32. Still falling, no buyer showing up yet."
+          ],
+          [
+            "Watch for",
+            "A real base plus a reclaim of $15.99 on volume. Not yet. Don't catch it."
+          ]
+        ],
+        "since": "2026-12-01"
+      },
+      "put": {
+        "verdict": "go",
+        "vlabel": "Looks solid",
+        "why": [
+          [
+            "The read",
+            "Under both averages ($15.99 / $18.88) at <b>3%</b> of range, RSI 32. Breaking down with room left toward $13.48."
+          ],
+          [
+            "Watch for",
+            "Void if it reclaims $15.99. That's the stop. Set it before you're in, not after."
+          ]
+        ],
+        "since": "2026-12-03"
+      },
+      "ivNear": 0.993,
+      "ivFar": 0.993,
+      "near": {
+        "expiry": "2026-12-04",
+        "dte": 1,
+        "call_cost": 16.57,
+        "put_cost": 45.42,
         "call_quoted": false,
         "put_quoted": false
       }
@@ -258,9 +258,9 @@
       "sym": "ELF",
       "co": "e.l.f. Beauty",
       "yf": "ELF",
-      "price": "$119.88",
-      "spot": 119.88,
-      "chg": "+7.3% · 1mo",
+      "price": "$124.24",
+      "spot": 124.24,
+      "chg": "+11.4% · 1mo",
       "dir": "up",
       "levels": [
         [
@@ -269,7 +269,7 @@
         ],
         [
           "Resistance",
-          "$119.88"
+          "$124.24"
         ],
         [
           "In range",
@@ -282,7 +282,7 @@
         "why": [
           [
             "The read",
-            "An ATM contract runs about <b>$175</b>, 1.7× the $100 you're working with. The setup doesn't matter if you can't buy it."
+            "An ATM contract runs about <b>$146</b>, 1.5× the $100 you're working with. The setup doesn't matter if you can't buy it."
           ],
           [
             "Watch for",
@@ -297,7 +297,7 @@
         "why": [
           [
             "The read",
-            "An ATM put runs about <b>$184</b>, 1.8× the $100 you're working with. Can't express it at this size."
+            "An ATM put runs about <b>$121</b>, 1.2× the $100 you're working with. Can't express it at this size."
           ],
           [
             "Watch for",
@@ -306,13 +306,13 @@
         ],
         "since": "2026-11-20"
       },
-      "ivNear": 0.506,
-      "ivFar": 0.506,
+      "ivNear": 0.474,
+      "ivFar": 0.483,
       "near": {
         "expiry": "2026-12-04",
-        "dte": 2,
-        "call_cost": 174.55,
-        "put_cost": 183.92,
+        "dte": 1,
+        "call_cost": 146.26,
+        "put_cost": 121.4,
         "call_quoted": false,
         "put_quoted": false
       }
@@ -325,8 +325,8 @@
     ],
     "put": [
       "Puts · Dec 4 expiry",
-      "<b>SOUN &amp; HIMS set up today.</b> <b>SOUN &amp; HIMS are the clean puts.</b> AI has no edge on this side. ELF is priced past the $100 budget, tracking only. Don't chase knives that already fell."
+      "<b>ODD set up today.</b> <b>SOUN &amp; ODD are the clean puts.</b> ELF is priced past the $100 budget, tracking only. Don't chase knives that already fell."
     ]
   },
-  "updated_at": "2026-12-02T11:34:10+00:00"
+  "updated_at": "2026-12-03T15:36:33+00:00"
 }
