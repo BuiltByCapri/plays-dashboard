@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04",
-  "analysis_date": "2026-12-04",
+  "updated": "2026-12-05",
+  "analysis_date": "2026-12-05",
   "names": [
     {
       "sym": "SOUN",
@@ -54,11 +54,11 @@
         ],
         "since": "2026-12-02"
       },
-      "ivNear": 0.82,
-      "ivFar": 0.82,
+      "ivNear": 0.875,
+      "ivFar": 0.836,
       "near": {
         "expiry": "2026-12-11",
-        "dte": 7,
+        "dte": 6,
         "call_cost": 13.5,
         "put_cost": 14.0,
         "call_quoted": true,
@@ -117,11 +117,11 @@
         ],
         "since": "2026-12-03"
       },
-      "ivNear": 0.719,
-      "ivFar": 0.752,
+      "ivNear": 0.768,
+      "ivFar": 0.766,
       "near": {
         "expiry": "2026-12-11",
-        "dte": 7,
+        "dte": 6,
         "call_cost": 57.0,
         "put_cost": 72.0,
         "call_quoted": true,
@@ -180,13 +180,13 @@
         ],
         "since": "2026-12-03"
       },
-      "ivNear": 0.734,
-      "ivFar": 0.652,
+      "ivNear": 0.766,
+      "ivFar": 1.614,
       "near": {
         "expiry": "2026-12-11",
-        "dte": 7,
-        "call_cost": 6.5,
-        "put_cost": 86.0,
+        "dte": 6,
+        "call_cost": 41.0,
+        "put_cost": 20.5,
         "call_quoted": true,
         "put_quoted": true
       }
@@ -247,9 +247,9 @@
       "ivFar": 0.992,
       "near": {
         "expiry": "2026-12-11",
-        "dte": 7,
-        "call_cost": 72.19,
-        "put_cost": 70.2,
+        "dte": 6,
+        "call_cost": 66.85,
+        "put_cost": 65.0,
         "call_quoted": false,
         "put_quoted": false
       }
@@ -282,7 +282,7 @@
         "why": [
           [
             "The read",
-            "An ATM contract runs about <b>$334</b>, 3.3× the $100 you're working with. The setup doesn't matter if you can't buy it."
+            "An ATM contract runs about <b>$308</b>, 3.1× the $100 you're working with. The setup doesn't matter if you can't buy it."
           ],
           [
             "Watch for",
@@ -297,7 +297,7 @@
         "why": [
           [
             "The read",
-            "An ATM put runs about <b>$364</b>, 3.6× the $100 you're working with. Can't express it at this size."
+            "An ATM put runs about <b>$335</b>, 3.3× the $100 you're working with. Can't express it at this size."
           ],
           [
             "Watch for",
@@ -307,26 +307,26 @@
         "since": "2026-11-20"
       },
       "ivNear": 0.507,
-      "ivFar": 0.503,
+      "ivFar": 0.512,
       "near": {
         "expiry": "2026-12-11",
-        "dte": 7,
-        "call_cost": 334.04,
-        "put_cost": 364.0,
+        "dte": 6,
+        "call_cost": 307.7,
+        "put_cost": 334.55,
         "call_quoted": false,
-        "put_quoted": true
+        "put_quoted": false
       }
     }
   ],
   "reads": {
     "call": [
       "Calls · Dec 11 expiry",
-      "<b>HIMS changed today.</b> <b>Quiet for longs.</b> Nothing's a clean call right now. SOUN, HIMS, AI &amp; ODD are worth watching, not buying. ELF is priced past the $100 budget, tracking only. No setup = no trade."
+      "<b>Quiet for longs.</b> Nothing's a clean call right now. SOUN, HIMS, AI &amp; ODD are worth watching, not buying. ELF is priced past the $100 budget, tracking only. No setup = no trade."
     ],
     "put": [
       "Puts · Dec 11 expiry",
-      "<b>ODD changed today.</b> <b>SOUN is the clean put.</b> ELF is priced past the $100 budget, tracking only. Don't chase knives that already fell."
+      "<b>SOUN is the clean put.</b> ELF is priced past the $100 budget, tracking only. Don't chase knives that already fell."
     ]
   },
-  "updated_at": "2026-12-04T21:22:03+00:00"
+  "updated_at": "2026-12-05T02:58:42+00:00"
 }
