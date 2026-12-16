@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15",
-  "analysis_date": "2026-12-15",
+  "updated": "2026-12-16",
+  "analysis_date": "2026-12-16",
   "names": [
     {
       "sym": "SOUN",
@@ -58,9 +58,9 @@
       "ivFar": 0.913,
       "near": {
         "expiry": "2026-12-18",
-        "dte": 3,
-        "call_cost": 46.1,
-        "put_cost": 0.04,
+        "dte": 2,
+        "call_cost": 46.05,
+        "put_cost": 0.0,
         "call_quoted": false,
         "put_quoted": false
       }
@@ -121,9 +121,9 @@
       "ivFar": 0.545,
       "near": {
         "expiry": "2026-12-18",
-        "dte": 3,
-        "call_cost": 26.49,
-        "put_cost": 21.1,
+        "dte": 2,
+        "call_cost": 22.1,
+        "put_cost": 16.83,
         "call_quoted": false,
         "put_quoted": false
       }
@@ -184,9 +184,9 @@
       "ivFar": 1.588,
       "near": {
         "expiry": "2026-12-18",
-        "dte": 3,
-        "call_cost": 11.47,
-        "put_cost": 53.3,
+        "dte": 2,
+        "call_cost": 7.44,
+        "put_cost": 49.33,
         "call_quoted": false,
         "put_quoted": false
       }
@@ -247,9 +247,9 @@
       "ivFar": 0.713,
       "near": {
         "expiry": "2026-12-18",
-        "dte": 3,
-        "call_cost": 34.31,
-        "put_cost": 27.92,
+        "dte": 2,
+        "call_cost": 28.58,
+        "put_cost": 22.32,
         "call_quoted": false,
         "put_quoted": false
       }
@@ -282,7 +282,7 @@
         "why": [
           [
             "The read",
-            "An ATM contract runs about <b>$218</b>, 2.2× the $100 you're working with. The setup doesn't matter if you can't buy it."
+            "An ATM contract runs about <b>$178</b>, 1.8× the $100 you're working with. The setup doesn't matter if you can't buy it."
           ],
           [
             "Watch for",
@@ -297,7 +297,7 @@
         "why": [
           [
             "The read",
-            "An ATM put runs about <b>$209</b>, 2.1× the $100 you're working with. Can't express it at this size."
+            "An ATM put runs about <b>$170</b>, 1.7× the $100 you're working with. Can't express it at this size."
           ],
           [
             "Watch for",
@@ -310,9 +310,9 @@
       "ivFar": 0.522,
       "near": {
         "expiry": "2026-12-18",
-        "dte": 3,
-        "call_cost": 218.23,
-        "put_cost": 208.52,
+        "dte": 2,
+        "call_cost": 178.48,
+        "put_cost": 170.0,
         "call_quoted": false,
         "put_quoted": false
       }
@@ -325,8 +325,8 @@
     ],
     "put": [
       "Puts · Dec 18 expiry",
-      "<b>SOUN set up today.</b> <b>SOUN is the clean put.</b> ELF is priced past the $100 budget, tracking only. Don't chase knives that already fell."
+      "<b>SOUN is the clean put.</b> ELF is priced past the $100 budget, tracking only. Don't chase knives that already fell."
     ]
   },
-  "updated_at": "2026-12-15T10:33:12+00:00"
+  "updated_at": "2026-12-16T06:19:39+00:00"
 }
